@@ -4,9 +4,11 @@ Weird Algorithm - https://cses.fi/problemset/task/1068/
 
 
 def werid_algorithm(n, l):
-    # Can be simulated elegantly with some simple recursion
-    # Iteration is practically more efficient, but recursion
-    # is a simple formulation of the problem.
+    """
+    Can be simulated elegantly with some simple recursion
+    Iteration is practically more efficient, but recursion
+    is a simple formulation of the problem.
+    """
     l.append(n)
     if n == 1:
         return l
